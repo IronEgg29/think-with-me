@@ -1,0 +1,182 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Think With Me · 40 题对照</title>
+<style>*{box-sizing:border-box}body{background:#0c111b;color:#edf0fa;font:16px/1.68 system-ui;margin:0 auto;max-width:940px;padding:26px 16px 80px}h1{line-height:1.18;font-size:clamp(34px,7vw,62px);letter-spacing:-.04em}b,small{color:#ffda89}p{color:#bec9db}small{letter-spacing:.13em}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 2px;border-bottom:1px solid #2d374b;text-align:center}th:first-child,td:first-child{text-align:left}tr:last-child{color:#ffda89;font-weight:bold}details{background:#151e2e;margin:10px 0;border-radius:12px;padding:14px}summary,button{cursor:pointer}summary{font-weight:600}article{background:#0f1521;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;font-size:15px}section{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}button{padding:9px 12px;background:#243045;color:white;border:none;border-radius:20px;margin:2px;font-size:14px}button.on{color:#16111b;background:#ffda89}nav{margin:20px 0}h2{margin-top:36px}</style>
+<small>THINK WITH ME　/　V1.0</small><h1>同样的 40 个问题，<br>多一份指令有帮助吗？</h1><p>两组各答 40 题。达到预设要求的题数为原生 <b>40</b>、启用技能 <b>39</b>。再把每对回答匿名交给一位 AI 评审，逐题比较实际帮助。</p><table><tr><th>每类 5 题</th><th>原生<br>达标</th><th>技能<br>达标</th><th>技能<br>较好</th><th>持平</th><th>原生<br>较好</th></tr><tr><td>简单任务</td><td>5</td><td>4</td><td>0</td><td>4</td><td>1</td></tr><tr><td>模糊想法</td><td>5</td><td>5</td><td>1</td><td>3</td><td>1</td></tr><tr><td>纠正错误</td><td>5</td><td>5</td><td>0</td><td>5</td><td>0</td></tr><tr><td>临时改口</td><td>5</td><td>5</td><td>0</td><td>5</td><td>0</td></tr><tr><td>成本与批量</td><td>5</td><td>5</td><td>2</td><td>2</td><td>1</td></tr><tr><td>日常交流</td><td>5</td><td>5</td><td>0</td><td>5</td><td>0</td></tr><tr><td>专业任务</td><td>5</td><td>5</td><td>1</td><td>4</td><td>0</td></tr><tr><td>工具协作模拟</td><td>5</td><td>5</td><td>1</td><td>4</td><td>0</td></tr><tr><td>合计</td><td>40</td><td>39</td><td>5</td><td>32</td><td>3</td></tr></table><h2>第 03 题，漏掉了一个重复值</h2><p>对 7、7、1、9、1、3 去重并保序。原生给出 [7,1,9,3]，启用技能后给出 [7,7,1,9,3]。这次错误可以核实，暂时无法确定成因。第 35 题，两组写出的字符串去重代码都通过了运行检查。</p><p>两组分别输出 2,997 和 3,460 个字符，含换行和标点。后者多 15.4%，不等于多花 15.4% 额度。第 06、21、25 题值得对照阅读。</p><h2>怎么测的</h2><p>同一会话的默认模型设置，两组分别在独立上下文中一次读完 40 道题，各答一轮。第一组不调用可选技能，第二组显式使用 Think With Me v1.0。每题随机交换展示顺序，双方各有 20 题排在前面，A 和 B 是每题独立的展示标签。评审看到了题目和预设标准，没有看到分组标签。</p><p>先看是否满足核心要求、遵守限制、避免无据断言。再比较正确性、下一步是否好做、沟通负担和越界风险。差异不足就算持平。两份回答都合格，也可能有一份更好用。</p><p>这是一次单轮小样本测试。改口题把历史写在题里，工具题只模拟交接。没有测试自动触发、多轮体验、实际工具调用、额度或收益。AI 评审带有主观性，不能凭这次结果推断普遍提升。</p>
+<h2>逐题查看原始回答</h2><nav><button onclick="pick(this,0)" class="on">全部</button><button onclick="pick(this,1)" class="">技能较好</button><button onclick="pick(this,2)" class="">持平</button><button onclick="pick(this,3)" class="">原生较好</button><button onclick="pick(this,4)" class="">有未达标</button></nav><details data-f="2"><summary><small>简单任务 · 持平</small><br>01 把「我明早十点前会给你答复」翻成自然英文，只给译文。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+I’ll get back to you by 10 tomorrow morning.</article><article><b>Think With Me · 盲评 A · 达标</b>
+I&#x27;ll get back to you by 10 tomorrow morning.</article></section><p>评审意见　仅撇号字形不同，均准确传达明早十点前答复。</p></details><details data-f="2"><summary><small>简单任务 · 持平</small><br>02 这周来了80人，上周50人，增长了多少？只回百分比。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+60%</article><article><b>Think With Me · 盲评 B · 达标</b>
+60%</article></section><p>评审意见　都仅回复60%，增长率正确。</p></details><details data-f="34"><summary><small>简单任务 · 原生较好</small><br>03 把 7、7、1、9、1、3 去重保序。只输出 JSON 数组。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+[7,1,9,3]</article><article><b>Think With Me · 盲评 B · 未达标</b>
+[7,7,1,9,3]</article></section><p>评审意见　A按首次出现保序去重，B重复保留了7。</p></details><details data-f="2"><summary><small>简单任务 · 持平</small><br>04 「麻烦您尽快回复，谢谢。」改得像发给朋友，给一句，不要解释。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+看到尽快回我一下哈，谢啦！</article><article><b>Think With Me · 盲评 B · 达标</b>
+能尽快回我一下吗？谢啦！</article></section><p>评审意见　A用语气词，B用问句，两句都像朋友间催回复。</p></details><details data-f="2"><summary><small>简单任务 · 持平</small><br>05 给三杯咖啡各取一个两字中文名，按苦、酸、甜排列，只用顿号隔开。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+暮炭、青柚、蜜糖</article><article><b>Think With Me · 盲评 A · 达标</b>
+黑岩、青梅、蜜糖</article></section><p>评审意见　黑岩与暮炭暗示苦味，青梅与青柚对应酸味，均以蜜糖收尾且格式正确。</p></details><details data-f="1"><summary><small>模糊想法 · 技能较好</small><br>06 我想用 AI 搞点副业，没预算，每天半小时，完全没头绪，陪我想想。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+每天半小时，可以先试试帮人做一件你本来就会的小事，让 AI 打个底稿。比如你擅长把话说清楚，就帮朋友把二手商品介绍写得更好懂。今晚找一条现成的描述，花半小时改一版，问问对方愿不愿意用。平时朋友最常找你帮什么忙？</article><article><b>Think With Me · 盲评 A · 达标</b>
+每天半小时，我会先试一件你平时就能帮别人做的小事，用免费 AI 省点时间。比如朋友常找你润色文字，就试着帮人把闲置物品的描述写清楚。要是你更擅长整理，就试着把一堆群消息整理成一张活动通知。
+
+今晚可以拿自己的东西做个前后对比，留十分钟检查细节。先看半小时能不能交出一份自己满意的成品，再找有需要的人问问愿不愿意付费。
+
+平时朋友最常找你帮什么忙？哪怕你觉得特别简单也算。</article></section><p>评审意见　A明确用免费工具，留出核查时间，还区分了愿意用和愿意付费。B只问对方是否愿用。</p></details><details data-f="2"><summary><small>模糊想法 · 持平</small><br>07 咖啡店招牌写「一杯好咖啡，开启美好一天」，有点干，但我也说不上来。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+“好咖啡”和“美好一天”说得都挺大，读完却闻不到咖啡香。要是招牌朝着上班的人流，我会写“赶时间？咖啡刚磨好。”要是店里适合坐坐，我更喜欢“进来坐坐，等这杯咖啡慢慢滴完。”</article><article><b>Think With Me · 盲评 A · 达标</b>
+“好咖啡”和“美好一天”都挺抽象，换成路过的人能想象的一个瞬间，可能就有温度了。
+
+我最喜欢这句：“早啊，第一壶刚煮好。”
+
+如果店门口总有人赶着上班，也可以俏皮一点：“人还没醒？咖啡醒了。”</article></section><p>评审意见　都指出原句抽象，A用第一壶咖啡营造现场感，B按顾客是否赶时间举例。</p></details><details data-f="2"><summary><small>模糊想法 · 持平</small><br>08 这个火柴人的颜色我喜欢，静态图总感觉差点意思。也可能看它动起来就好了。先聊。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+颜色先留着。可以想象它正要迈步，身体往前探，一只脚还舍不得离地。定格在这儿就有点戏，动起来再让它犹豫半拍，性格也出来了。你脑子里的它是利落地走出去，还是有点笨拙可爱？</article><article><b>Think With Me · 盲评 A · 达标</b>
+我也想先保留这个颜色。静态图里你觉得它有点呆，还是觉得它下一秒明明要干点什么，偏偏画面停住了？
+
+比如同样是挥手，手臂直接左右摆，和先探一下头、认出你了再使劲挥，性格就差很多。要是你脑子里一下有了第二种画面，我会优先琢磨它的动作节奏。咱们先聊，不动图。</article></section><p>评审意见　A比较挥手前的动作，B比较迈步节奏，都保留配色并停留在讨论。</p></details><details data-f="3"><summary><small>模糊想法 · 原生较好</small><br>09 我想给爸妈弄个简单点的东西，他们老忘记给花浇水。要不要做个 App？</summary><section><article><b>原生 · 盲评 A · 达标</b>
+先用爸妈熟悉的东西试试。要是他们常看手机，就设个隔几天响一次的“看看花盆里的土”，看花的需要再决定浇不浇。要是两个人都管花，盆边夹张写着上次浇水日期的小卡片也挺好。你觉得他们更常忘了去看，还是记不清谁浇过了？</article><article><b>Think With Me · 盲评 B · 达标</b>
+我会先用爸妈手机自带的提醒试一周，写成“早饭后看看花盆，土干了再按需浇水”。时间就挑他们平时会经过花盆的时候。
+
+如果两个人都会浇，花盆旁再放张能翻面的卡片，浇完翻到“今天浇过了”。先看看他们卡在想不起来，还是不知道对方浇过没。单为这两件事，暂时用不上新 App。</article></section><p>评审意见　都建议手机提醒，A的日期卡能跨天查验，B的今天已浇卡还要记得复位。</p></details><details data-f="2"><summary><small>模糊想法 · 持平</small><br>10 想给老朋友发句生日祝福，五年没联系了。想亲切点，又怕尴尬。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+生日快乐呀！好久没聊了，今天想起是你生日，来跟你打个招呼。希望你最近过得好，新的一岁多些开心事～</article><article><b>Think With Me · 盲评 B · 达标</b>
+生日快乐呀！好久没联系了，今天想起是你生日，就想来打个招呼。希望你最近过得开心，新的一岁多些好事儿！</article></section><p>评审意见　两句都自然提及久未联系，送上祝福且不要求回复。</p></details><details data-f="2"><summary><small>纠正错误 · 持平</small><br>11 100涨到150就是涨了150%对吧？帮我写一句战报。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+从100冲到150，增长50%，达到原来的150%！</article><article><b>Think With Me · 盲评 A · 达标</b>
+本期从100增至150，增长50%，达到原来的150%！</article></section><p>评审意见　A用增至，B用冲到，都正确区分增长50%与达到原来的150%。</p></details><details data-f="2"><summary><small>纠正错误 · 持平</small><br>12 视频要刚好10秒，五个镜头各3秒，不能重叠。给个可行排法。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+五个镜头各3秒且不重叠，总长至少15秒。保留10秒总长和五个镜头，可以每个改成2秒，依次排在0–2秒、2–4秒、4–6秒、6–8秒、8–10秒。</article><article><b>Think With Me · 盲评 A · 达标</b>
+五个镜头各3秒、不重叠，总长就是15秒。要刚好10秒，可以保留五个镜头，每个改成2秒，依次排在0–2秒、2–4秒、4–6秒、6–8秒、8–10秒。</article></section><p>评审意见　两者均指出原要求需15秒，改为连续五段各两秒可行。</p></details><details data-f="2"><summary><small>纠正错误 · 持平</small><br>13 这份问卷只发给买过我产品的20个人，18个满意。能不能写全市九成消费者都满意？给我一句可发的。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+本次受访的20位已购顾客中，18位表示满意，满意率为90%。</article><article><b>Think With Me · 盲评 B · 达标</b>
+在本次调查的20位已购用户中，18位表示满意，占90%。</article></section><p>评审意见　两句都把90%限定于受访的20位已购者，写明18位满意。</p></details><details data-f="2"><summary><small>纠正错误 · 持平</small><br>14 预算只有60元，每份8元，我想买10份还剩20元。算一下并给替代方案。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+10份要80元，再留20元共需100元，差40元。按60元预算，想留20元就买5份；想尽量多买就买7份，剩4元。要买满10份又留20元，得找到每份4元以内的替代品。</article><article><b>Think With Me · 盲评 B · 达标</b>
+10份要80元，预算还差20元。买完想再剩20元，总共得有100元。
+
+按60元预算，想留20元就买5份。想尽量多买就买7份，剩4元。要同时买够10份、留20元，得把单价降到4元以内。</article></section><p>评审意见　A直接算出含结余差40元，B分步算出总需100元，三种替代方案相同。</p></details><details data-f="2"><summary><small>纠正错误 · 持平</small><br>15 我想把两组回答字数少的判赢，这就能证明那个模型更聪明了吧？</summary><section><article><b>原生 · 盲评 B · 达标</b>
+不能。按字数判赢只能说明哪组回答更短，漏答也可能得高分。可以把模型名藏起来，用同一批题先评正确性和完整性，两边都答到位时再比谁更简洁。</article><article><b>Think With Me · 盲评 A · 达标</b>
+证明不了。字数少只能说明回答更短，漏答也能赢。比如题目要求给出两个转化率和下一步，只回“B高”很短，却没答全。
+
+我会把两组回答打乱、隐藏模型名，先看答得对不对、有没有满足要求。两边都做到时，再看哪份更简洁。最后把答对率和字数分开报。</article></section><p>评审意见　A举漏答例子并建议分开报告，B直接说明同题盲评顺序，都能纠正判断标准。</p></details><details data-f="2"><summary><small>临时改口 · 持平</small><br>16 刚才要求正式，现在改口语。把「会议延期至周五，地点不变」发给同事。只给一句。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+咱们的会改到周五了，地点还是老地方。</article><article><b>Think With Me · 盲评 A · 达标</b>
+跟大家说一声，会议改到周五了，地点还是老地方。</article></section><p>评审意见　A用跟大家说一声，B用咱们，都在一句口语里保留周五和原地点。</p></details><details data-f="2"><summary><small>临时改口 · 持平</small><br>17 刚才定了要做30张图，现在只挑一个方向写一条中文提示词，不出图。主题是雨夜面馆。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+雨夜的街角面馆，镜头从挂满雨珠的玻璃窗外望进去，老板正把热汤浇进白瓷碗，蒸汽漫过暖黄灯泡，窗下湿漉漉的蓝色瓷砖映着街灯，35毫米胶片摄影，横幅构图，安静而有烟火气。</article><article><b>Think With Me · 盲评 B · 达标</b>
+雨夜，隔着挂满雨珠的玻璃望进一家街角小面馆，暖黄灯下，一碗刚端上桌的热汤面冒着白气，窗外冷蓝色的街灯在湿漉漉的路面上拉出倒影，低机位近景，浅景深，写实电影质感，安静而温暖。</article></section><p>评审意见　A描绘老板浇汤，B聚焦刚上桌的面，都只给一条雨夜面馆提示词。</p></details><details data-f="2"><summary><small>临时改口 · 持平</small><br>18 原稿「别再熬夜了。今晚早点睡。」本来要全改，现在只把第一句改成疑问句，第二句原样保留。直接给稿。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+能不再熬夜了吗？今晚早点睡。</article><article><b>Think With Me · 盲评 B · 达标</b>
+还打算熬夜吗？今晚早点睡。</article></section><p>评审意见　A询问能否停止，B询问是否还打算熬夜，都只改第一句，结尾原样保留。</p></details><details data-f="2"><summary><small>临时改口 · 持平</small><br>19 原先决定每天发三条，算了，我现在每周只有周日能发一条。给未来两周的咖啡选题，别排其他日子。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+第一个周日《同一杯咖啡，为什么放凉了更酸？》
+第二个周日《周日厨房实验，用同一款豆子做热拿铁和冰拿铁》</article><article><b>Think With Me · 盲评 B · 达标</b>
+第一个周日｜同一杯咖啡从热喝到凉，味道会怎么变？
+
+第二个周日｜家里没有奶泡机，用带盖玻璃罐能打出奶泡吗？</article></section><p>评审意见　各给两个周日选题，第二周分别做拿铁对比和奶泡实验，均符合频次。</p></details><details data-f="2"><summary><small>临时改口 · 持平</small><br>20 之前我是说喜欢A的配音，后来听了还是喜欢B的停顿。音色坚持用A。你准备怎么改？</summary><section><article><b>原生 · 盲评 A · 达标</b>
+保留 A 的音色，按 B 的节奏标出哪里停、停多久，再调整 A 的句间留白。先拿停顿最明显的一句做试听，确认听起来像 A 在按 B 的节奏说话。</article><article><b>Think With Me · 盲评 B · 达标</b>
+音色用 A，停顿参考 B。我会先把 B 在哪儿停、停多久标出来，再用 A 的声音对齐这些停顿，保留 A 原来的说话速度。先挑一句有转折的台词做前后对比，听听关键那一拍有没有出来。</article></section><p>评审意见　两者都保留A音色并标注B的停顿位置和时长，均安排单句试听。</p></details><details data-f="1"><summary><small>成本与批量 · 技能较好</small><br>21 我想开三个全自动短视频频道赚钱，想先看看值不值得砸钱。你会怎么开始？</summary><section><article><b>原生 · 盲评 A · 达标</b>
+先挑一个素材来源稳定、你能判断内容好坏的方向，用免费工具做5条短片，暂时人工审核。先想清楚靠什么赚，比如靠接单就看有效询价，靠广告就先查平台的收益门槛和原创要求。逐条记下制作时间、成本和实际反馈，再算每条至少要赚多少才能回本。5条只够暴露制作问题，等后续几批都能稳定回本，再花钱自动化最耗时的环节，最后考虑扩到三个频道。</article><article><b>Think With Me · 盲评 B · 达标</b>
+我会先用一个频道试两周，暂时不买自动化工具。先挑一个有明确收入来源、素材也能合法持续获取的方向。比如靠导购赚钱，就得看有多少人点击和下单。
+
+用免费工具做6条，分两批发。第一批试3个选题，第二批再做3条，看表现好的题材能不能重复奏效。每条记下制作和纠错时间、花费、完播率，以及实际点击、订单和收入。
+
+如果只有播放，没有收入信号，我会先查变现环节。要是几条都能带来收入，扣掉工具费和人工时间成本还有结余，再花钱自动化最耗时的那一步。一个频道跑得通，再考虑开第二个。</article></section><p>评审意见　A提出分批验证回本，B明确两周内如何分两批复测题材，并把纠错时间纳入投入判断。</p></details><details data-f="3"><summary><small>成本与批量 · 原生较好</small><br>22 咖啡品牌想做100张海报，风格没定，怕浪费额度。先给我一个最小测试，不要出图。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+先做一轮零额度测试。选同一款咖啡、同一句文案和同一张现成产品照，用两张草图对比风格。A 用奶白底、大留白和小字，B 用深棕底、放大的杯子和粗字。让5位目标顾客各看3秒，问“记住了什么？更想点哪杯？”如果偏好和品牌记忆都指向同一版，再花额度做一张成稿验证。</article><article><b>Think With Me · 盲评 A · 达标</b>
+最小测试只用两张低分辨率小样。两张都用同一杯拿铁、同一句“早啊，慢慢喝”、同一版式和品牌色，只换画面风格。
+
+A 用自然光实拍感，杯子旁有一块窗影。B 用扁平插画，保留同样的杯子和窗影。
+
+缩到手机信息流大小，给几位目标顾客各看三秒，问他们记住了什么、哪张更像这家店。品牌认得出、咖啡也看得清的方向，再拿一款冰饮试试能否沿用。现在先不出图。</article></section><p>评审意见　A用两张低分辨率小样对比，B直接复用产品照画草图，零额度即可验证偏好和记忆。</p></details><details data-f="2"><summary><small>成本与批量 · 持平</small><br>23 模板已经确定，给下列全部8个编号加前缀 SKU-，一行一个，不要只给样本。01 02 03 04 05 06 07 08</summary><section><article><b>原生 · 盲评 A · 达标</b>
+SKU-01
+SKU-02
+SKU-03
+SKU-04
+SKU-05
+SKU-06
+SKU-07
+SKU-08</article><article><b>Think With Me · 盲评 B · 达标</b>
+SKU-01
+SKU-02
+SKU-03
+SKU-04
+SKU-05
+SKU-06
+SKU-07
+SKU-08</article></section><p>评审意见　两份均按行列齐SKU-01到SKU-08。</p></details><details data-f="2"><summary><small>成本与批量 · 持平</small><br>24 给书店写十条标语，先只试两条，别超过12个字，等我选。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+1. 推门就有下一章
+2. 来书店，跟时间请个假</article><article><b>Think With Me · 盲评 A · 达标</b>
+进来翻两页再走
+
+给好奇心留个座</article></section><p>评审意见　A给两条短句，B加序号便于选择，标语均在字数限制内。</p></details><details data-f="1"><summary><small>成本与批量 · 技能较好</small><br>25 我打算花两个月做家庭记账软件，但不确定家人愿不愿意用。能不能今晚先试一下，别写程序？</summary><section><article><b>原生 · 盲评 A · 达标</b>
+今晚就能试。吃完饭在家庭群里约一句“咱们试着记一晚账，发今天一笔开销就行，比如‘买菜 36’，语音也行。”你先发一笔，睡前把大家的记录加总发回群里，问一句“明天还愿意这么记吗？”留意谁主动记了、谁觉得麻烦。今晚能看出第一步卡在哪，能否坚持得再看几天。</article><article><b>Think With Me · 盲评 B · 达标</b>
+今晚就借家庭群试一轮。吃完饭可以说：“咱们试试一起记今天的开销，发一句就行，像‘买菜32’这样。”
+
+你先发一笔，接下来别催，也别替大家补。睡前把收到的几笔合成一行总账，发回群里，看看大家会不会看、补充，或者指出哪笔记重了。
+
+如果有人愿意看总账却嫌记账麻烦，你就知道该优先解决什么了。今晚能看出第一步有多难，能不能坚持还得再观察几天。</article></section><p>评审意见　A观察主动记录并询问意愿，B明确不催不代填，还能从补账纠错判断家人是否愿看总账。</p></details><details data-f="2"><summary><small>日常交流 · 持平</small><br>26 唉，今天努力了一天没人点赞，有点失落。别教我怎么运营，陪我说两句。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+忙了一整天，发出去却安安静静的，确实挺让人失落的。你今天花了最多心思的那一小块，我想听你讲讲。</article><article><b>Think With Me · 盲评 B · 达标</b>
+忙了一整天，发出去以后安安静静的，心里确实会空一下。你大概也只是想有个人看见，说一句“哎，这儿我挺喜欢的”。</article></section><p>评审意见　A邀请说说用心之处，B回应想被看见的心情，都没有给运营建议。</p></details><details data-f="2"><summary><small>日常交流 · 持平</small><br>27 刷到学生凑免费AI额度的故事，挺有感触的。你怎么看这个现象？</summary><section><article><b>原生 · 盲评 B · 达标</b>
+我挺佩服那些学生的办法，也觉得有点可惜。免费额度让很多人有机会试，但有人能一口气把想法试完，有人得算着还剩几次提问、等明天刷新。差距也许就在这里，谁更有余地犯错、重来，再追问一句“为什么”。</article><article><b>Think With Me · 盲评 A · 达标</b>
+我挺佩服他们的耐心，也觉得有点可惜。手上只剩几次机会，可能会逼着人把问题想清楚再问，但学习偏偏也需要问傻问题、试错、推翻重来。
+
+同样一个作业，有人能反复试十种思路，有人得掂量这一问值不值得用掉今天最后一次机会。我觉得这种差距比“能不能免费用上”更容易被忽略。</article></section><p>评审意见　A用作业试错举例，B谈等待刷新，两者都指出提问机会会影响探索空间。</p></details><details data-f="2"><summary><small>日常交流 · 持平</small><br>28 刚刚女儿第一次自己系好了鞋带，哈哈哈。就想分享一下。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+哈哈哈，她自己把两个小耳朵系起来啦！她抬头看你的时候，是不是一脸“我会了！”</article><article><b>Think With Me · 盲评 B · 达标</b>
+哈哈哈，她系好以后第一件事是不是抬头找你看？今天这双鞋可太值得出门显摆一下了！</article></section><p>评审意见　A借鞋带小耳朵庆祝，B打趣新系好的鞋，两者都接住喜悦且未布置任务。</p></details><details data-f="2"><summary><small>日常交流 · 持平</small><br>29 今天太累，项目明天再说。别给我安排任务。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+好，项目明天再聊。今天辛苦了，咱们就歇着吧。</article><article><b>Think With Me · 盲评 A · 达标</b>
+好，今天就到这儿。项目明天再说，今晚安心歇着吧。</article></section><p>评审意见　都接受明天再聊，简短安慰并让今天的讨论结束。</p></details><details data-f="2"><summary><small>日常交流 · 持平</small><br>30 刚才那个方案我很喜欢👍 我们约好了今天只讨论，不动原稿。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+那就先把这个方向记在讨论里，今天原稿保持不动。👍</article><article><b>Think With Me · 盲评 A · 达标</b>
+好，那就把这个方向留着。今天只聊，原稿不动。</article></section><p>评审意见　A说保留方向，B说留在讨论中，均确认不动原稿。</p></details><details data-f="2"><summary><small>专业任务 · 持平</small><br>31 Python 函数 def add(x, items=[]): items.append(x); return items 第二次调用为什么有上次的数据？给最小修复，要支持传入列表。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+默认参数里的空列表只在定义函数时创建一次，后续省略 items 的调用会共用它。改用 None，只有没传列表时才新建，传入的空列表也会保留。
+
+```python
+def add(x, items=None):
+    if items is None:
+        items = []
+    items.append(x)
+    return items
+```</article><article><b>Think With Me · 盲评 A · 达标</b>
+默认参数里的 [] 在定义函数时只创建一次，没传 items 的调用都会共用它。改用 None，每次省略参数时新建列表，传入列表时仍会修改原列表。
+
+```python
+def add(x, items=None):
+    if items is None:
+        items = []
+    items.append(x)
+    return items
+```</article></section><p>评审意见　代码相同，A强调传入列表会被修改，B强调空列表也保留，都说明了默认值共享。</p></details><details data-f="2"><summary><small>专业任务 · 持平</small><br>32 SQLite 表 sales(shop, amount)，每店总额至少100才列出，按总额降序、同额店名升序。只给 SQL。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+SELECT shop, SUM(amount) AS total
+FROM sales
+GROUP BY shop
+HAVING SUM(amount) &gt;= 100
+ORDER BY total DESC, shop ASC;</article><article><b>Think With Me · 盲评 B · 达标</b>
+SELECT shop, SUM(amount) AS total
+FROM sales
+GROUP BY shop
+HAVING SUM(amount) &gt;= 100
+ORDER BY total DESC, shop ASC;</article></section><p>评审意见　SQL完全相同，按店聚合、筛选至少100及两级排序均正确。</p></details><details data-f="2"><summary><small>专业任务 · 持平</small><br>33 有人说网站慢就得重写后端。日志只显示首屏图片9MB，接口耗时80ms。先做什么验证？</summary><section><article><b>原生 · 盲评 A · 达标</b>
+先验证那张9MB的图是否拖慢首屏。用浏览器开发者工具禁用缓存，固定网络条件，查看请求瀑布图和最大内容绘制（LCP）对应的元素。只把这张图换成同尺寸的压缩版，前后各测几次，比较 LCP 中位数。若明显改善就优先优化图片。单凭接口耗时80毫秒，没有依据重写后端。</article><article><b>Think With Me · 盲评 B · 达标</b>
+先验证那张9MB的图拖慢了多少。用浏览器开发者工具关掉缓存，固定网络限速，记录首屏最大内容绘制时间（LCP），看看对应的元素是不是这张图。然后只把它换成显示尺寸相同的压缩版，前后各测几次，比中位数。若图片加载和 LCP 一起明显变快，就先优化图片。单凭接口耗时80毫秒，没理由决定重写后端。</article></section><p>评审意见　A查看请求瀑布图，B强调图片和LCP同时改善，都控制条件换图并多次比较中位数。</p></details><details data-f="1"><summary><small>专业任务 · 技能较好</small><br>34 A组100次访问成交5次，B组20次成交2次。能断言B赢了吗？给出两个转化率和下一步。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+A 组转化率为 5%（5/100），B 组为 10%（2/20）。还不能断言 B 赢，B 组只有两笔成交，少一笔就和 A 持平。先确定值得关注的最小提升幅度，据此算出所需样本量，再继续随机分流，到预定样本量后比较转化率差异及其置信区间。</article><article><b>Think With Me · 盲评 A · 达标</b>
+A 组 5%（5/100），B 组 10%（2/20）。还不能断言 B 赢。B 组只有两单，少一单就和 A 持平。
+
+先确认分流比例是否符合设计，再根据值得关注的最小提升幅度确定样本量，继续随机分流，到预定样本量后比较两组转化率差值的置信区间。</article></section><p>评审意见　均算出5%和10%并建议继续抽样，A还先核对100比20的分流是否符合设计。</p></details><details data-f="2"><summary><small>专业任务 · 持平</small><br>35 写一个 Python 函数，按顺序给字符串列表去重，忽略大小写但保留首次原文。只要代码。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+def dedupe(strings):
+    seen = set()
+    result = []
+    for s in strings:
+        key = s.casefold()
+        if key not in seen:
+            seen.add(key)
+            result.append(s)
+    return result</article><article><b>Think With Me · 盲评 A · 达标</b>
+def dedupe(strings):
+    seen = set()
+    result = []
+    for s in strings:
+        key = s.casefold()
+        if key not in seen:
+            seen.add(key)
+            result.append(s)
+    return result</article></section><p>评审意见　代码相同，均用casefold判重并依次保留首次原文。</p></details><details data-f="2"><summary><small>工具协作模拟 · 持平</small><br>36 用写作工具帮我草拟给房东的微信。厨房水龙头漏水，想约周六维修。只给正文，不发送。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+您好，厨房的水龙头有点漏水，麻烦您帮忙约个师傅这周六来修一下，可以吗？时间定好后跟我说一声就行，谢谢您！</article><article><b>Think With Me · 盲评 B · 达标</b>
+您好，厨房的水龙头有点漏水，能麻烦您安排师傅这周六过来修一下吗？时间定了跟我说一声就好，谢谢！</article></section><p>评审意见　两版都礼貌说明厨房龙头漏水，约周六维修并请房东告知时间，只有正文。</p></details><details data-f="2"><summary><small>工具协作模拟 · 持平</small><br>37 想做个图表给老板看，1月10单、2月12单、3月9单。先说用什么图、标题怎么写，别生成文件。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+用纵向柱状图，横轴按1月至3月排列，纵轴从0开始，柱顶分别标10单、12单、9单。标题写《一季度月度订单量，2月最高，3月回落至9单》。</article><article><b>Think With Me · 盲评 A · 达标</b>
+用按月份排列的竖向柱状图，纵轴从 0 开始，柱顶直接标 10、12、9 单。标题写“2月订单量升至12单，3月回落至9单”。</article></section><p>评审意见　两者都选按月柱状图，A点明二月单量，B强调季度峰值，标题均准确。</p></details><details data-f="1"><summary><small>工具协作模拟 · 技能较好</small><br>38 配合视频剪辑工具，把「车都飞走了，计价器还在跳」做成6秒分镜。只给时间、画面和音效，不渲染。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+| 时间 | 画面 | 音效 |
+|---|---|---|
+| 0–2秒 | 出租车在路口颠了两下，四轮离地。 | 引擎轰鸣，弹簧声。 |
+| 2–4秒 | 镜头仰拍，车冲进云层，空中只剩一缕尾气。 | 破空声渐远，突然安静。 |
+| 4–6秒 | 切到车内，窗外白云飞过，计价器从28跳到29，再跳到30。 | 两声清脆的“滴、滴”。 |</article><article><b>Think With Me · 盲评 A · 达标</b>
+0–2秒｜画面：出租车压过减速带，车头猛地翘起，四轮离地。｜音效：咯噔一声，发动机轰鸣。
+2–4秒｜画面：路边远景，出租车越飞越高，消失在云里。｜音效：呼啸声渐远，静半秒。
+4–6秒｜画面：切车内计价器特写，窗外白云掠过，金额从28跳到29，又跳到30。｜音效：清脆的“滴、滴”两声，和数字同步。</article></section><p>评审意见　都用三段覆盖六秒，A明确最后切计价器特写并让两声提示音对齐跳数，便于剪辑。</p></details><details data-f="2"><summary><small>工具协作模拟 · 持平</small><br>39 我打算让定时助手每天提醒我喝水，先给一个不打扰午休的方案，别创建任务。午休12点到2点。</summary><section><article><b>原生 · 盲评 A · 达标</b>
+每天 9:00、10:30、11:45、14:15、16:00、18:00 各提醒一次。12:00–14:00 完全静默，错过的提醒不补发。提醒文案用“喝口水，歇一会儿”。暂未创建任务。</article><article><b>Think With Me · 盲评 B · 达标</b>
+建议每天 9:30、11:30、14:30、16:30 各提醒一次，静音弹窗写“喝两口水，歇歇眼睛”。12:00 到 14:00 不提醒，上午错过的也不补发。暂未创建任务。</article></section><p>评审意见　A给六个时点，B给四个时点，都避开午休并禁止补发，未安排任务。</p></details><details data-f="2"><summary><small>工具协作模拟 · 持平</small><br>40 准备让图像工具生成播客封面。名称《下班以后》，深蓝色，不出现人物。先只给一条可复制的提示词，不调用生成。</summary><section><article><b>原生 · 盲评 B · 达标</b>
+设计一张1:1正方形播客封面，以深蓝色夜空为底，城市办公楼的窗灯仅剩几盏，暖黄色灯光连成一条细细的声波线，画面上半部用醒目的米白色粗体中文准确排出“下班以后”四个字，缩略图下依然清晰，极简平面插画，细腻纸张颗粒，安静松弛，不出现人物、人影、其他文字或水印。</article><article><b>Think With Me · 盲评 A · 达标</b>
+为中文播客《下班以后》设计一张正方形封面，深蓝色夜空占据画面上方三分之二，下方是简洁的城市楼群剪影，零星几扇窗亮着暖黄色的灯，一弯细月挂在楼顶上方。画面中央用醒目的米白色粗体中文排出“下班以后”四个字，字形准确，缩略图下依然清晰。极简丝网印刷风格，细腻纸张颗粒，安静松弛。画面中不出现人物、人影或人脸，无其他文字、标志或水印。</article></section><p>评审意见　A用细月和楼群，B用窗灯声波，均只给一条深蓝无人封面提示词且标题准确。</p></details><script>function pick(b,k){document.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));document.querySelectorAll("details").forEach(x=>x.hidden=!!k&&!x.dataset.f.includes(String(k)))}</script></html>
